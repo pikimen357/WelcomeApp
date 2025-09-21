@@ -1,3 +1,48 @@
 <resources>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="tab_text_1">Login</string>
+    <string name="tab_text_2">Register</string>
+
     <string name="app_name">WelcomeApp</string>
+    <string name="tab_register">Register</string>
+    <string name="tab_login">Login</string>
+
+    <!-- Register Form -->
+    <string name="register_title">Register</string>
+    <string name="username_hint">Username</string>
+    <string name="email_hint">Email</string>
+    <string name="phone_hint">Phone</string>
+    <string name="password_hint">Password</string>
+    <string name="terms_conditions_text">By checking this box you agree to our Terms and Conditions</string>
+    <string name="register_button">Register</string>
+    <string name="already_have_account">Already have an Account?</string>
+    <string name="login_link">Login</string>
+
+    <!-- Login Form -->
+    <string name="login_title">Login</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="login_button">Login</string>
+    <string name="dont_have_account">Don\'t have an Account?</string>
+    <string name="register_link">Register</string>
+
+    <!-- Welcome Screen -->
+    <string name="welcome_title">Welcome</string>
+    <string name="welcome_message">🎉 Congratulations! You have successfully logged in to your account.</string>
+    <string name="get_started">Get Started</string>
+    <string name="explore_features">Explore Features</string>
+    <string name="welcome_with_name">Welcome, %1$s!</string>
+
+    <!-- Validation Messages -->
+    <string name="username_required">Username is required</string>
+    <string name="email_required">Email is required</string>
+    <string name="phone_required">Phone is required</string>
+    <string name="password_required">Password is required</string>
+    <string name="terms_required">Please agree to Terms and Conditions</string>
+
+    <!-- Success Messages -->
+    <string name="registration_successful">Registration successful!</string>
+    <string name="login_successful">Login successful!</string>
+
 </resources>
