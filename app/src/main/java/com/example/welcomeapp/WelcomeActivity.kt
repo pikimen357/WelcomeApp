@@ -34,9 +34,6 @@ class WelcomeActivity : AppCompatActivity() {
 
     private fun setupViews(username: String?) {
         // Update welcome message if username is available
-//        if (!username.isNullOrEmpty()) {
-//            binding.tvWelcome.text = "Welcome, $username!"
-//        }
 
         // Optional: Add a logout or back button
         binding.btnBack.setOnClickListener {
